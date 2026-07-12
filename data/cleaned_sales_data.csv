@@ -1,0 +1,601 @@
+Order ID,Order Date,Customer ID,Customer Name,Segment,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+CA-2023-1008,2023-01-01,CS-119,Lisa Lewis,Corporate,South,Furniture,Chairs,Stackable Plastic Chair,609.18,5,0.0,35.68
+CA-2024-1165,2023-01-02,CS-114,Thomas Garcia,Home Office,Central,Technology,Accessories,Wireless Mouse,362.96,1,0.3,51.74
+CA-2024-1086,2023-01-03,CS-104,Michael Brown,Corporate,Central,Technology,Machines,Laminating Machine,2616.7,5,0.1,519.7
+CA-2023-1238,2023-01-06,CS-110,Barbara White,Corporate,West,Furniture,Tables,Computer Desk,522.06,10,0.2,51.71
+CA-2024-1220,2023-01-08,CS-118,Christopher Rodriguez,Consumer,East,Furniture,Chairs,Folding Chair,1442.15,10,0.3,140.35
+CA-2023-1269,2023-01-10,CS-108,James Thomas,Consumer,Central,Furniture,Furnishings,Wall Clock,389.46,2,0.1,54.3
+CA-2024-1268,2023-01-10,CS-103,Emily Davis,Home Office,Central,Technology,Phones,Wireless Desk Phone,1109.78,3,0.1,165.09
+CA-2024-1264,2023-01-11,CS-111,William Harris,Consumer,Central,Furniture,Bookcases,3-Shelf Bookcase,2224.76,9,0.0,272.0
+CA-2023-1122,2023-01-12,CS-108,James Thomas,Home Office,Central,Technology,Accessories,Wireless Mouse,928.4,2,0.2,267.5
+CA-2024-1213,2023-01-14,CS-116,Charles Robinson,Home Office,Central,Office Supplies,Envelopes,Self-Seal Envelopes,152.54,7,0.0,24.36
+CA-2024-1253,2023-01-14,CS-107,Taylor Anderson,Consumer,Central,Office Supplies,Fasteners,Binder Clips Pack,12.62,1,0.3,2.37
+CA-2023-1216,2023-01-19,CS-100,John Doe,Home Office,West,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,242.44,3,0.0,32.1
+CA-2024-1009,2023-01-19,CS-111,William Harris,Home Office,Central,Office Supplies,Art,Watercolor Set,49.08,9,0.3,17.36
+CA-2023-1292,2023-01-20,CS-119,Lisa Lewis,Corporate,West,Office Supplies,Binders,Presentation Folder,109.71,9,0.1,25.3
+CA-2024-1092,2023-01-20,CS-115,Nancy Martinez,Corporate,East,Furniture,Chairs,Office Ergonomic Chair,2051.58,9,0.0,116.17
+CA-2023-1113,2023-01-20,CS-114,Thomas Garcia,Corporate,South,Furniture,Furnishings,Floor Mat,1403.82,7,0.0,169.27
+CA-2024-1161,2023-01-25,CS-116,Charles Robinson,Corporate,South,Office Supplies,Binders,3-Ring Binder 1-inch,35.68,2,0.0,13.85
+CA-2023-1047,2023-01-27,CS-102,Robert Johnson,Consumer,East,Technology,Copiers,Laser Printer,324.29,1,0.3,70.39
+CA-2023-1169,2023-01-28,CS-109,Linda Jackson,Consumer,West,Technology,Machines,Paper Shredder,187.28,1,0.3,40.97
+CA-2023-1023,2023-01-29,CS-103,Emily Davis,Corporate,West,Technology,Copiers,Desktop Copier,910.7,2,0.3,161.23
+CA-2024-1033,2023-01-30,CS-115,Nancy Martinez,Home Office,East,Furniture,Furnishings,Desk Lamp,249.12,2,0.3,27.81
+CA-2024-1182,2023-01-31,CS-117,Karen Clark,Consumer,West,Office Supplies,Envelopes,Manila Envelopes Pack,190.76,10,0.1,36.92
+CA-2023-1245,2023-02-01,CS-115,Nancy Martinez,Consumer,West,Furniture,Furnishings,Wall Clock,334.6,3,0.2,48.76
+CA-2024-1193,2023-02-02,CS-104,Michael Brown,Consumer,Central,Technology,Machines,Paper Shredder,1037.41,4,0.3,197.43
+CA-2023-1287,2023-02-04,CS-106,David Wilson,Corporate,East,Technology,Accessories,External Hard Drive 1TB,2283.01,7,0.0,284.07
+CA-2024-1237,2023-02-05,CS-102,Robert Johnson,Consumer,Central,Office Supplies,Fasteners,Paper Clips Tub,242.32,7,0.0,67.82
+CA-2023-1110,2023-02-11,CS-101,Jane Smith,Consumer,West,Technology,Copiers,All-in-One Inkjet Printer,3318.15,9,0.2,592.59
+CA-2024-1070,2023-02-15,CS-101,Jane Smith,Corporate,East,Office Supplies,Fasteners,Rubber Bands Box,203.56,8,0.3,58.96
+CA-2023-1019,2023-02-15,CS-100,John Doe,Corporate,West,Technology,Copiers,Desktop Copier,854.15,8,0.0,110.88
+CA-2024-1134,2023-02-16,CS-116,Charles Robinson,Consumer,South,Office Supplies,Binders,Heavy Duty Binder 3-inch,209.96,10,0.0,66.22
+CA-2023-1108,2023-02-21,CS-109,Linda Jackson,Corporate,South,Office Supplies,Fasteners,Paper Clips Tub,62.59,2,0.3,15.66
+CA-2023-1083,2023-02-23,CS-110,Barbara White,Consumer,Central,Furniture,Furnishings,Wall Clock,1202.04,5,0.1,100.17
+CA-2024-1126,2023-02-24,CS-106,David Wilson,Consumer,East,Furniture,Tables,Conference Table,717.18,8,0.3,38.78
+CA-2024-1083,2023-02-27,CS-111,William Harris,Corporate,West,Technology,Machines,Paper Shredder,1695.15,7,0.3,416.28
+CA-2023-1129,2023-02-27,CS-104,Michael Brown,Home Office,Central,Furniture,Bookcases,Wooden Wall Shelves,2535.85,10,0.1,376.75
+CA-2023-1235,2023-03-05,CS-109,Linda Jackson,Consumer,East,Office Supplies,Envelopes,Manila Envelopes Pack,267.94,10,0.3,92.73
+CA-2023-1082,2023-03-05,CS-114,Thomas Garcia,Consumer,Central,Technology,Phones,Wireless Desk Phone,366.84,1,0.1,65.11
+CA-2023-1069,2023-03-09,CS-104,Michael Brown,Corporate,Central,Office Supplies,Fasteners,Binder Clips Pack,161.22,5,0.0,50.42
+CA-2023-1242,2023-03-09,CS-106,David Wilson,Home Office,West,Technology,Machines,Laminating Machine,2193.4,4,0.3,546.99
+CA-2023-1293,2023-03-10,CS-101,Jane Smith,Consumer,West,Furniture,Tables,Conference Table,601.92,8,0.3,69.7
+CA-2024-1094,2023-03-11,CS-103,Emily Davis,Home Office,East,Technology,Accessories,Mechanical Keyboard,515.15,5,0.0,139.22
+CA-2023-1126,2023-03-12,CS-115,Nancy Martinez,Consumer,Central,Office Supplies,Paper,Letter Copy Paper,221.04,7,0.3,70.88
+CA-2024-1148,2023-03-13,CS-102,Robert Johnson,Corporate,Central,Office Supplies,Paper,Legal Pad,6.0,1,0.1,0.99
+CA-2024-1056,2023-03-13,CS-117,Karen Clark,Consumer,East,Office Supplies,Envelopes,Manila Envelopes Pack,396.98,10,0.2,122.3
+CA-2024-1130,2023-03-14,CS-117,Karen Clark,Home Office,South,Furniture,Furnishings,Wall Clock,366.07,3,0.0,49.51
+CA-2023-1295,2023-03-14,CS-109,Linda Jackson,Consumer,West,Technology,Phones,Smartphone X1,1686.01,4,0.1,356.9
+CA-2023-1109,2023-03-17,CS-112,Richard Martin,Home Office,South,Technology,Copiers,Laser Printer,3005.86,10,0.2,387.32
+CA-2023-1136,2023-03-18,CS-101,Jane Smith,Consumer,South,Furniture,Tables,Conference Table,110.76,3,0.3,0.0
+CA-2024-1128,2023-03-20,CS-107,Taylor Anderson,Corporate,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,50.5,2,0.2,8.6
+CA-2024-1013,2023-03-23,CS-115,Nancy Martinez,Consumer,South,Technology,Copiers,Desktop Copier,1646.97,7,0.0,469.53
+CA-2023-1003,2023-03-23,CS-107,Taylor Anderson,Consumer,South,Office Supplies,Envelopes,Bubble Mailers,125.92,6,0.0,24.28
+CA-2023-1030,2023-03-24,CS-104,Michael Brown,Consumer,West,Office Supplies,Paper,Letter Copy Paper,39.78,2,0.0,10.15
+CA-2024-1216,2023-03-24,CS-116,Charles Robinson,Consumer,South,Furniture,Furnishings,Wall Clock,800.78,5,0.2,98.81
+CA-2023-1055,2023-03-24,CS-110,Barbara White,Home Office,South,Office Supplies,Envelopes,Bubble Mailers,12.45,1,0.2,4.19
+CA-2024-1189,2023-03-26,CS-109,Linda Jackson,Home Office,East,Office Supplies,Paper,A4 Printer Paper,12.11,2,0.1,2.57
+CA-2024-1135,2023-03-27,CS-113,Jessica Thompson,Home Office,Central,Office Supplies,Fasteners,Binder Clips Pack,161.58,8,0.2,59.43
+CA-2023-1155,2023-03-28,CS-104,Michael Brown,Corporate,East,Furniture,Bookcases,3-Shelf Bookcase,437.38,3,0.1,47.01
+CA-2023-1092,2023-03-29,CS-116,Charles Robinson,Corporate,East,Technology,Phones,Mobile Charger,2890.49,8,0.0,428.44
+CA-2024-1296,2023-03-31,CS-103,Emily Davis,Consumer,East,Technology,Machines,Laminating Machine,2695.36,8,0.3,629.48
+CA-2023-1100,2023-03-31,CS-110,Barbara White,Home Office,Central,Technology,Phones,Bluetooth Headset,3371.08,5,0.1,418.93
+CA-2023-1215,2023-04-01,CS-104,Michael Brown,Home Office,South,Technology,Machines,Paper Shredder,796.37,7,0.1,221.71
+CA-2023-1221,2023-04-02,CS-103,Emily Davis,Home Office,South,Furniture,Chairs,Office Ergonomic Chair,514.3,2,0.2,39.3
+CA-2024-1120,2023-04-02,CS-114,Thomas Garcia,Consumer,Central,Technology,Accessories,Wireless Mouse,1145.06,7,0.2,117.74
+CA-2024-1203,2023-04-04,CS-100,John Doe,Corporate,East,Furniture,Bookcases,3-Shelf Bookcase,209.11,2,0.1,25.6
+CA-2023-1048,2023-04-04,CS-115,Nancy Martinez,Corporate,South,Office Supplies,Art,Colored Pencils Pack,76.05,3,0.3,21.87
+CA-2024-1107,2023-04-05,CS-118,Christopher Rodriguez,Consumer,Central,Office Supplies,Binders,Presentation Folder,103.95,9,0.2,23.39
+CA-2023-1212,2023-04-10,CS-115,Nancy Martinez,Consumer,Central,Technology,Accessories,USB-C Hub,994.01,2,0.3,151.2
+CA-2024-1285,2023-04-10,CS-100,John Doe,Consumer,Central,Technology,Phones,Mobile Charger,613.85,2,0.0,72.34
+CA-2023-1164,2023-04-12,CS-114,Thomas Garcia,Consumer,East,Furniture,Furnishings,Picture Frame,312.8,1,0.1,43.23
+CA-2023-1056,2023-04-13,CS-114,Thomas Garcia,Consumer,Central,Furniture,Chairs,Stackable Plastic Chair,96.61,1,0.3,10.3
+CA-2024-1117,2023-04-13,CS-105,Sarah Miller,Home Office,Central,Technology,Phones,Bluetooth Headset,3020.6,7,0.3,689.53
+CA-2023-1279,2023-04-16,CS-103,Emily Davis,Consumer,South,Technology,Phones,Smartphone X1,1088.33,7,0.1,193.69
+CA-2024-1194,2023-04-17,CS-117,Karen Clark,Consumer,East,Technology,Machines,Laminating Machine,999.34,3,0.1,113.92
+CA-2023-1220,2023-04-19,CS-115,Nancy Martinez,Consumer,West,Office Supplies,Fasteners,Paper Clips Tub,76.82,6,0.3,0.0
+CA-2024-1036,2023-04-20,CS-110,Barbara White,Home Office,East,Office Supplies,Fasteners,Rubber Bands Box,99.14,7,0.1,24.38
+CA-2023-1152,2023-04-22,CS-105,Sarah Miller,Home Office,West,Technology,Accessories,Mechanical Keyboard,1101.65,6,0.3,254.99
+CA-2023-1067,2023-04-23,CS-100,John Doe,Consumer,East,Office Supplies,Paper,Sticky Notes,7.36,1,0.0,1.98
+CA-2023-1128,2023-04-26,CS-101,Jane Smith,Home Office,South,Technology,Phones,Wireless Desk Phone,1650.03,4,0.0,309.86
+CA-2024-1004,2023-04-26,CS-113,Jessica Thompson,Corporate,Central,Office Supplies,Paper,Sticky Notes,29.23,6,0.2,11.62
+CA-2024-1026,2023-04-27,CS-110,Barbara White,Corporate,South,Technology,Phones,Wireless Desk Phone,1598.04,4,0.3,313.69
+CA-2023-1154,2023-04-27,CS-108,James Thomas,Home Office,South,Technology,Copiers,Laser Printer,1683.38,7,0.3,406.03
+CA-2023-1223,2023-04-27,CS-112,Richard Martin,Corporate,South,Office Supplies,Envelopes,Bubble Mailers,273.58,8,0.0,90.72
+CA-2023-1229,2023-04-27,CS-103,Emily Davis,Home Office,West,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,964.39,5,0.1,95.71
+CA-2024-1064,2023-05-01,CS-116,Charles Robinson,Consumer,Central,Technology,Accessories,External Hard Drive 1TB,1841.36,4,0.3,523.93
+CA-2023-1050,2023-05-05,CS-100,John Doe,Home Office,West,Technology,Accessories,USB-C Hub,2315.61,9,0.0,616.94
+CA-2024-1023,2023-05-05,CS-108,James Thomas,Corporate,South,Technology,Accessories,Mechanical Keyboard,7855.45,10,0.0,2252.77
+CA-2024-1152,2023-05-08,CS-114,Thomas Garcia,Corporate,East,Office Supplies,Art,Watercolor Set,407.2,10,0.1,90.05
+CA-2023-1285,2023-05-09,CS-114,Thomas Garcia,Home Office,East,Furniture,Chairs,Executive Leather Chair,138.65,1,0.3,20.77
+CA-2023-1054,2023-05-10,CS-116,Charles Robinson,Home Office,Central,Furniture,Furnishings,Desk Lamp,2617.37,9,0.1,150.45
+CA-2023-1009,2023-05-12,CS-115,Nancy Martinez,Home Office,West,Office Supplies,Fasteners,Binder Clips Pack,294.85,7,0.1,73.64
+CA-2024-1071,2023-05-16,CS-111,William Harris,Corporate,West,Technology,Phones,Smartphone X1,3371.98,8,0.0,430.69
+CA-2023-1125,2023-05-16,CS-116,Charles Robinson,Corporate,South,Technology,Phones,Mobile Charger,3021.83,5,0.1,510.4
+CA-2024-1124,2023-05-16,CS-117,Karen Clark,Consumer,West,Office Supplies,Paper,Legal Pad,45.93,6,0.3,8.23
+CA-2023-1017,2023-05-16,CS-111,William Harris,Consumer,West,Office Supplies,Art,Watercolor Set,293.27,8,0.0,84.65
+CA-2023-1180,2023-05-17,CS-112,Richard Martin,Consumer,East,Office Supplies,Paper,Letter Copy Paper,76.7,5,0.2,16.72
+CA-2023-1123,2023-05-17,CS-115,Nancy Martinez,Consumer,South,Technology,Copiers,All-in-One Inkjet Printer,5357.31,9,0.1,1174.12
+CA-2024-1062,2023-05-17,CS-103,Emily Davis,Home Office,South,Furniture,Chairs,Folding Chair,83.05,2,0.2,7.61
+CA-2024-1119,2023-05-17,CS-108,James Thomas,Consumer,Central,Office Supplies,Paper,A4 Printer Paper,143.06,7,0.1,22.28
+CA-2024-1003,2023-05-19,CS-115,Nancy Martinez,Home Office,West,Office Supplies,Envelopes,Bubble Mailers,294.48,10,0.1,63.77
+CA-2023-1005,2023-05-23,CS-107,Taylor Anderson,Home Office,Central,Technology,Machines,Label Maker,964.48,7,0.3,117.6
+CA-2024-1251,2023-05-24,CS-111,William Harris,Home Office,South,Furniture,Bookcases,Wooden Wall Shelves,232.96,4,0.3,28.98
+CA-2023-1151,2023-05-26,CS-111,William Harris,Unknown,Central,Office Supplies,Paper,Legal Pad,118.64,6,0.2,19.12
+CA-2023-1286,2023-05-30,CS-101,Jane Smith,Corporate,South,Furniture,Furnishings,Floor Mat,1274.84,4,0.0,79.29
+CA-2024-1127,2023-06-01,CS-103,Emily Davis,Corporate,East,Furniture,Bookcases,3-Shelf Bookcase,742.45,3,0.1,80.45
+CA-2023-1202,2023-06-01,CS-118,Christopher Rodriguez,Home Office,East,Furniture,Chairs,Stackable Plastic Chair,1978.46,9,0.3,212.1
+CA-2024-1028,2023-06-02,CS-108,James Thomas,Consumer,Central,Office Supplies,Fasteners,Paper Clips Tub,107.46,10,0.2,24.57
+CA-2023-1251,2023-06-02,CS-111,William Harris,Corporate,West,Technology,Copiers,Desktop Copier,2837.65,8,0.0,741.5
+CA-2024-1010,2023-06-05,CS-110,Barbara White,Corporate,West,Furniture,Furnishings,Floor Mat,683.81,7,0.2,64.91
+CA-2024-1147,2023-06-05,CS-116,Charles Robinson,Corporate,West,Furniture,Furnishings,Picture Frame,1788.75,7,0.2,258.25
+CA-2023-1043,2023-06-05,CS-104,Michael Brown,Home Office,Central,Furniture,Tables,Conference Table,2262.6,9,0.1,288.64
+CA-2024-1250,2023-06-07,CS-113,Jessica Thompson,Consumer,South,Furniture,Tables,Computer Desk,688.36,4,0.1,71.34
+CA-2023-1205,2023-06-12,CS-102,Robert Johnson,Corporate,South,Furniture,Chairs,Executive Leather Chair,1250.22,4,0.0,119.58
+CA-2023-1107,2023-06-13,CS-110,Barbara White,Home Office,Central,Furniture,Tables,Study Table,1710.4,9,0.0,247.19
+CA-2024-1111,2023-06-13,CS-108,James Thomas,Consumer,East,Office Supplies,Art,Watercolor Set,26.86,1,0.0,6.03
+CA-2024-1292,2023-06-14,CS-113,Jessica Thompson,Corporate,South,Furniture,Tables,Conference Table,1879.63,10,0.2,96.65
+CA-2023-1195,2023-06-14,CS-102,Robert Johnson,Home Office,East,Office Supplies,Fasteners,Binder Clips Pack,136.7,8,0.3,23.97
+CA-2024-1079,2023-06-15,CS-107,Taylor Anderson,Consumer,East,Office Supplies,Fasteners,Paper Clips Tub,106.42,8,0.0,41.98
+CA-2023-1103,2023-06-15,CS-110,Barbara White,Home Office,West,Office Supplies,Fasteners,Rubber Bands Box,60.44,2,0.1,18.35
+CA-2024-1166,2023-06-15,CS-117,Karen Clark,Home Office,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,52.68,2,0.3,14.55
+CA-2024-1283,2023-06-15,CS-104,Michael Brown,Home Office,South,Furniture,Chairs,Executive Leather Chair,1052.07,4,0.1,157.12
+CA-2024-1088,2023-06-17,CS-101,Jane Smith,Corporate,Central,Office Supplies,Art,Colored Pencils Pack,151.88,5,0.1,29.74
+CA-2024-1018,2023-06-17,CS-103,Emily Davis,Consumer,East,Technology,Machines,Label Maker,3287.58,6,0.1,833.9
+CA-2024-1261,2023-06-19,CS-114,Thomas Garcia,Home Office,South,Technology,Machines,Paper Shredder,1908.02,10,0.1,545.17
+CA-2024-1098,2023-06-22,CS-102,Robert Johnson,Corporate,West,Office Supplies,Paper,Legal Pad,38.58,2,0.2,13.51
+CA-2023-1218,2023-06-23,CS-103,Emily Davis,Corporate,East,Office Supplies,Art,Colored Pencils Pack,347.89,10,0.0,62.25
+CA-2024-1218,2023-06-24,CS-105,Sarah Miller,Corporate,West,Technology,Accessories,Mechanical Keyboard,2991.33,8,0.1,408.45
+CA-2024-1195,2023-06-25,CS-110,Barbara White,Corporate,South,Furniture,Chairs,Executive Leather Chair,1421.75,9,0.1,89.56
+CA-2024-1184,2023-06-25,CS-116,Charles Robinson,Home Office,South,Technology,Phones,Smartphone X1,488.77,3,0.3,90.87
+CA-2023-1156,2023-06-27,CS-117,Karen Clark,Consumer,South,Office Supplies,Paper,Letter Copy Paper,197.24,6,0.0,39.21
+CA-2024-1169,2023-07-01,CS-100,John Doe,Consumer,South,Office Supplies,Paper,Legal Pad,4.71,1,0.2,1.67
+CA-2024-1271,2023-07-02,CS-113,Jessica Thompson,Home Office,Central,Technology,Accessories,External Hard Drive 1TB,1289.59,3,0.2,365.27
+CA-2024-1100,2023-07-03,CS-112,Richard Martin,Home Office,Central,Furniture,Bookcases,Wooden Wall Shelves,552.3,10,0.3,71.4
+CA-2024-1051,2023-07-04,CS-110,Barbara White,Unknown,East,Technology,Phones,Smartphone X1,463.88,1,0.2,64.3
+CA-2024-1162,2023-07-05,CS-100,John Doe,Home Office,East,Office Supplies,Envelopes,Manila Envelopes Pack,271.11,6,0.0,56.91
+CA-2023-1086,2023-07-05,CS-119,Lisa Lewis,Consumer,South,Furniture,Furnishings,Wall Clock,954.46,4,0.3,70.06
+CA-2023-1284,2023-07-06,CS-104,Michael Brown,Corporate,East,Technology,Machines,Label Maker,1851.62,8,0.0,193.36
+CA-2024-1198,2023-07-07,CS-118,Christopher Rodriguez,Consumer,South,Technology,Phones,Wireless Desk Phone,912.97,3,0.0,130.97
+CA-2024-1095,2023-07-09,CS-114,Thomas Garcia,Home Office,East,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,639.98,7,0.2,39.91
+CA-2023-1099,2023-07-10,CS-115,Nancy Martinez,Home Office,South,Technology,Phones,Bluetooth Headset,1849.1,5,0.3,212.3
+CA-2023-1273,2023-07-11,CS-117,Karen Clark,Corporate,West,Office Supplies,Envelopes,Bubble Mailers,131.74,6,0.2,32.95
+CA-2024-1281,2023-07-12,CS-117,Karen Clark,Consumer,East,Furniture,Bookcases,3-Shelf Bookcase,2194.39,10,0.0,120.26
+CA-2024-1090,2023-07-12,CS-117,Karen Clark,Home Office,East,Office Supplies,Envelopes,Manila Envelopes Pack,74.49,2,0.2,13.76
+CA-2023-1053,2023-07-13,CS-107,Taylor Anderson,Home Office,South,Furniture,Furnishings,Desk Lamp,1148.33,6,0.3,170.92
+CA-2024-1180,2023-07-13,CS-115,Nancy Martinez,Home Office,South,Technology,Copiers,Laser Printer,3537.78,10,0.1,998.04
+CA-2023-1133,2023-07-14,CS-103,Emily Davis,Home Office,South,Furniture,Tables,Study Table,690.0,4,0.2,55.78
+CA-2024-1058,2023-07-14,CS-104,Michael Brown,Consumer,West,Furniture,Tables,Study Table,337.6,7,0.3,49.51
+CA-2024-1016,2023-07-14,CS-109,Linda Jackson,Corporate,South,Office Supplies,Art,Oil Pastels,87.99,3,0.1,27.41
+CA-2024-1294,2023-07-15,CS-118,Christopher Rodriguez,Consumer,Central,Office Supplies,Binders,Heavy Duty Binder 3-inch,154.17,5,0.3,36.68
+CA-2024-1190,2023-07-15,CS-119,Lisa Lewis,Consumer,Central,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1709.63,6,0.0,166.18
+CA-2023-1025,2023-07-16,CS-113,Jessica Thompson,Home Office,South,Technology,Accessories,USB-C Hub,1474.12,7,0.3,242.42
+CA-2024-1299,2023-07-17,CS-119,Lisa Lewis,Home Office,South,Furniture,Furnishings,Floor Mat,2162.2,7,0.1,202.68
+CA-2024-1214,2023-07-18,CS-113,Jessica Thompson,Corporate,Central,Technology,Machines,Label Maker,4042.24,6,0.1,1061.59
+CA-2023-1087,2023-07-18,CS-111,William Harris,Home Office,South,Office Supplies,Art,Oil Pastels,392.71,9,0.1,64.03
+CA-2023-1248,2023-07-18,CS-110,Barbara White,Corporate,South,Office Supplies,Fasteners,Binder Clips Pack,47.43,5,0.2,9.11
+CA-2023-1079,2023-07-18,CS-111,William Harris,Corporate,West,Furniture,Chairs,Executive Leather Chair,545.91,5,0.0,36.97
+CA-2024-1200,2023-07-19,CS-112,Richard Martin,Consumer,East,Office Supplies,Binders,Presentation Folder,116.07,3,0.0,36.48
+CA-2023-1230,2023-07-20,CS-106,David Wilson,Consumer,South,Furniture,Furnishings,Floor Mat,493.98,6,0.0,62.84
+CA-2023-1153,2023-07-22,CS-114,Thomas Garcia,Home Office,South,Office Supplies,Binders,Presentation Folder,155.42,4,0.0,54.38
+CA-2023-1022,2023-07-24,CS-114,Thomas Garcia,Corporate,Central,Furniture,Tables,Conference Table,542.53,4,0.2,46.18
+CA-2023-1197,2023-07-24,CS-103,Emily Davis,Consumer,West,Furniture,Bookcases,3-Shelf Bookcase,1697.54,8,0.3,236.79
+CA-2023-1034,2023-07-24,CS-100,John Doe,Home Office,West,Furniture,Tables,Study Table,350.7,2,0.2,23.42
+CA-2024-1007,2023-07-25,CS-119,Lisa Lewis,Corporate,East,Office Supplies,Binders,3-Ring Binder 1-inch,195.07,7,0.2,30.19
+CA-2024-1011,2023-07-27,CS-104,Michael Brown,Corporate,West,Office Supplies,Paper,Letter Copy Paper,156.51,6,0.1,57.89
+CA-2023-1262,2023-07-28,CS-113,Jessica Thompson,Home Office,South,Furniture,Bookcases,Wooden Wall Shelves,1229.31,9,0.3,151.92
+CA-2023-1016,2023-07-29,CS-110,Barbara White,Consumer,Central,Office Supplies,Paper,Sticky Notes,217.47,8,0.3,63.23
+CA-2023-1076,2023-07-29,CS-109,Linda Jackson,Consumer,West,Office Supplies,Art,Sketchbook,54.06,2,0.3,11.22
+CA-2024-1039,2023-07-30,CS-110,Barbara White,Corporate,Central,Office Supplies,Art,Colored Pencils Pack,444.5,10,0.1,0.0
+CA-2024-1093,2023-07-30,CS-118,Christopher Rodriguez,Consumer,West,Technology,Copiers,Desktop Copier,470.66,2,0.2,120.56
+CA-2024-1025,2023-08-01,CS-119,Lisa Lewis,Corporate,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,2101.06,9,0.2,158.51
+CA-2024-1021,2023-08-01,CS-101,Jane Smith,Consumer,West,Furniture,Bookcases,3-Shelf Bookcase,734.76,3,0.2,61.07
+CA-2024-1187,2023-08-01,CS-107,Taylor Anderson,Consumer,South,Furniture,Furnishings,Floor Mat,710.02,5,0.2,53.57
+CA-2024-1065,2023-08-03,CS-113,Jessica Thompson,Corporate,Central,Technology,Machines,Laminating Machine,446.24,2,0.0,124.51
+CA-2024-1006,2023-08-03,CS-117,Karen Clark,Consumer,West,Technology,Copiers,Laser Printer,4692.4,8,0.0,963.63
+CA-2024-1230,2023-08-04,CS-107,Taylor Anderson,Home Office,East,Furniture,Furnishings,Picture Frame,1726.58,5,0.0,180.94
+CA-2024-1279,2023-08-05,CS-112,Richard Martin,Home Office,East,Furniture,Furnishings,Floor Mat,1458.61,9,0.3,118.61
+CA-2023-1085,2023-08-08,CS-110,Barbara White,Corporate,West,Furniture,Tables,Wooden Dining Table,277.48,2,0.0,32.24
+CA-2024-1067,2023-08-10,CS-119,Lisa Lewis,Corporate,West,Office Supplies,Art,Watercolor Set,240.78,8,0.1,38.05
+CA-2024-1069,2023-08-10,CS-118,Christopher Rodriguez,Corporate,South,Office Supplies,Binders,Presentation Folder,101.43,7,0.1,0.0
+CA-2023-1168,2023-08-11,CS-102,Robert Johnson,Consumer,West,Furniture,Furnishings,Wall Clock,1010.46,7,0.0,75.6
+CA-2023-1233,2023-08-11,CS-106,David Wilson,Consumer,Central,Technology,Copiers,Laser Printer,1849.99,3,0.2,393.04
+CA-2023-1188,2023-08-13,CS-118,Christopher Rodriguez,Corporate,Central,Furniture,Tables,Wooden Dining Table,1454.01,10,0.0,174.98
+CA-2023-1239,2023-08-14,CS-105,Sarah Miller,Home Office,East,Technology,Accessories,External Hard Drive 1TB,2064.2,9,0.1,327.62
+CA-2023-1150,2023-08-16,CS-116,Charles Robinson,Home Office,West,Office Supplies,Art,Oil Pastels,201.51,8,0.2,54.55
+CA-2024-1242,2023-08-16,CS-112,Richard Martin,Consumer,East,Furniture,Bookcases,Wooden Wall Shelves,503.44,8,0.2,52.94
+CA-2023-1166,2023-08-20,CS-116,Charles Robinson,Home Office,South,Furniture,Chairs,Stackable Plastic Chair,692.89,2,0.0,50.51
+CA-2024-1078,2023-08-21,CS-115,Nancy Martinez,Corporate,Central,Furniture,Tables,Computer Desk,747.11,5,0.2,50.97
+CA-2024-1191,2023-08-21,CS-106,David Wilson,Corporate,West,Technology,Machines,Label Maker,3875.54,8,0.3,550.0
+CA-2023-1204,2023-08-22,CS-104,Michael Brown,Corporate,South,Office Supplies,Art,Oil Pastels,94.2,10,0.3,32.02
+CA-2024-1188,2023-08-24,CS-118,Christopher Rodriguez,Consumer,South,Technology,Copiers,All-in-One Inkjet Printer,4244.18,8,0.2,799.34
+CA-2024-1077,2023-08-26,CS-116,Charles Robinson,Home Office,Central,Office Supplies,Fasteners,Rubber Bands Box,146.85,6,0.3,42.85
+CA-2024-1207,2023-08-27,CS-100,John Doe,Home Office,East,Office Supplies,Paper,Legal Pad,24.63,4,0.2,6.01
+CA-2023-1290,2023-08-27,CS-110,Barbara White,Home Office,Central,Office Supplies,Paper,A4 Printer Paper,54.21,7,0.3,15.71
+CA-2024-1005,2023-08-28,CS-106,David Wilson,Home Office,Central,Furniture,Chairs,Office Ergonomic Chair,98.33,1,0.2,0.0
+CA-2023-1021,2023-08-31,CS-105,Sarah Miller,Consumer,South,Furniture,Tables,Computer Desk,1627.75,7,0.2,107.3
+CA-2024-1029,2023-09-01,CS-111,William Harris,Corporate,Central,Furniture,Bookcases,3-Shelf Bookcase,324.53,2,0.0,30.63
+CA-2024-1115,2023-09-03,CS-108,James Thomas,Home Office,South,Office Supplies,Art,Colored Pencils Pack,274.64,9,0.3,104.22
+CA-2023-1131,2023-09-04,CS-107,Taylor Anderson,Corporate,West,Office Supplies,Binders,Presentation Folder,189.5,7,0.1,44.07
+CA-2023-1148,2023-09-05,CS-108,James Thomas,Home Office,West,Technology,Machines,Paper Shredder,710.6,2,0.3,122.16
+CA-2023-1144,2023-09-06,CS-118,Christopher Rodriguez,Home Office,West,Technology,Machines,Laminating Machine,545.81,3,0.1,107.44
+CA-2023-1117,2023-09-06,CS-101,Jane Smith,Home Office,West,Technology,Accessories,Wireless Mouse,306.68,2,0.1,87.66
+CA-2023-1066,2023-09-07,CS-104,Michael Brown,Home Office,West,Furniture,Tables,Wooden Dining Table,594.27,4,0.0,46.19
+CA-2023-1145,2023-09-10,CS-115,Nancy Martinez,Home Office,West,Office Supplies,Binders,3-Ring Binder 1-inch,79.82,5,0.3,18.55
+CA-2023-1142,2023-09-10,CS-102,Robert Johnson,Consumer,Central,Furniture,Furnishings,Floor Mat,812.02,7,0.2,76.71
+CA-2024-1241,2023-09-11,CS-102,Robert Johnson,Corporate,East,Technology,Phones,Mobile Charger,1178.35,2,0.2,182.33
+CA-2024-1263,2023-09-12,CS-106,David Wilson,Home Office,East,Furniture,Bookcases,Wooden Wall Shelves,2733.33,10,0.2,334.03
+CA-2024-1248,2023-09-13,CS-117,Karen Clark,Consumer,Central,Office Supplies,Envelopes,Self-Seal Envelopes,171.95,5,0.1,65.73
+CA-2023-1283,2023-09-13,CS-105,Sarah Miller,Home Office,South,Office Supplies,Paper,Sticky Notes,25.25,2,0.2,8.48
+CA-2024-1055,2023-09-14,CS-114,Thomas Garcia,Consumer,South,Furniture,Chairs,Office Ergonomic Chair,909.52,7,0.0,92.35
+CA-2024-1108,2023-09-15,CS-119,Lisa Lewis,Home Office,South,Technology,Accessories,Wireless Mouse,1569.12,9,0.3,410.77
+CA-2023-1254,2023-09-15,CS-112,Richard Martin,Consumer,South,Office Supplies,Art,Oil Pastels,29.67,8,0.3,5.02
+CA-2024-1172,2023-09-16,CS-117,Karen Clark,Corporate,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,114.22,7,0.3,31.9
+CA-2024-1286,2023-09-22,CS-115,Nancy Martinez,Corporate,South,Technology,Accessories,Wireless Mouse,2104.47,10,0.3,264.74
+CA-2023-1184,2023-09-23,CS-102,Robert Johnson,Consumer,East,Furniture,Furnishings,Floor Mat,643.05,2,0.0,92.75
+CA-2024-1254,2023-09-27,CS-107,Taylor Anderson,Home Office,South,Furniture,Furnishings,Desk Lamp,1889.97,9,0.1,137.85
+CA-2023-1018,2023-09-28,CS-103,Emily Davis,Consumer,West,Office Supplies,Art,Watercolor Set,140.87,6,0.3,53.11
+CA-2024-1298,2023-09-28,CS-109,Linda Jackson,Corporate,West,Furniture,Furnishings,Desk Lamp,46.3,1,0.2,3.87
+CA-2024-1110,2023-10-01,CS-109,Linda Jackson,Home Office,West,Office Supplies,Fasteners,Paper Clips Tub,65.79,7,0.2,19.08
+CA-2024-1256,2023-10-03,CS-111,William Harris,Corporate,Central,Technology,Machines,Laminating Machine,481.8,6,0.2,135.72
+CA-2023-1162,2023-10-03,CS-113,Jessica Thompson,Corporate,South,Furniture,Chairs,Folding Chair,1732.13,9,0.3,251.2
+CA-2024-1129,2023-10-03,CS-119,Lisa Lewis,Home Office,East,Office Supplies,Binders,Presentation Folder,176.59,10,0.1,28.64
+CA-2024-1085,2023-10-07,CS-113,Jessica Thompson,Consumer,South,Technology,Accessories,Mechanical Keyboard,1064.18,3,0.2,0.0
+CA-2023-1061,2023-10-07,CS-105,Sarah Miller,Corporate,South,Office Supplies,Art,Colored Pencils Pack,63.47,8,0.3,0.0
+CA-2023-1059,2023-10-09,CS-100,John Doe,Home Office,East,Technology,Machines,Paper Shredder,1746.02,4,0.2,404.79
+CA-2023-1137,2023-10-09,CS-117,Karen Clark,Corporate,East,Technology,Machines,Laminating Machine,429.89,2,0.2,77.11
+CA-2023-1210,2023-10-11,CS-108,James Thomas,Home Office,Central,Furniture,Tables,Wooden Dining Table,233.3,1,0.2,27.55
+CA-2024-1159,2023-10-12,CS-102,Robert Johnson,Consumer,East,Technology,Copiers,Laser Printer,1537.24,2,0.0,0.0
+CA-2024-1205,2023-10-13,CS-119,Lisa Lewis,Corporate,East,Furniture,Tables,Study Table,1261.19,5,0.1,94.83
+CA-2024-1201,2023-10-13,CS-105,Sarah Miller,Consumer,East,Technology,Phones,Wireless Desk Phone,1089.59,5,0.0,186.99
+CA-2024-1222,2023-10-14,CS-107,Taylor Anderson,Corporate,South,Technology,Machines,Label Maker,3061.25,7,0.2,334.14
+CA-2024-1125,2023-10-15,CS-111,William Harris,Corporate,Central,Office Supplies,Fasteners,Rubber Bands Box,284.57,9,0.3,53.45
+CA-2023-1298,2023-10-19,CS-119,Lisa Lewis,Consumer,West,Office Supplies,Binders,Heavy Duty Binder 3-inch,61.34,4,0.2,17.04
+CA-2024-1022,2023-10-19,CS-119,Lisa Lewis,Home Office,West,Office Supplies,Fasteners,Rubber Bands Box,12.93,1,0.3,4.39
+CA-2023-1014,2023-10-20,CS-113,Jessica Thompson,Home Office,South,Furniture,Tables,Computer Desk,1089.96,4,0.2,60.73
+CA-2023-1282,2023-10-21,CS-115,Nancy Martinez,Home Office,East,Technology,Machines,Paper Shredder,1372.71,5,0.1,189.04
+CA-2023-1045,2023-10-23,CS-109,Linda Jackson,Home Office,South,Furniture,Tables,Computer Desk,2235.2,10,0.1,256.52
+CA-2023-1105,2023-10-24,CS-109,Linda Jackson,Corporate,West,Technology,Machines,Paper Shredder,2283.25,8,0.3,293.93
+CA-2023-1094,2023-10-28,CS-106,David Wilson,Consumer,West,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1525.2,9,0.0,191.15
+CA-2024-1116,2023-11-01,CS-106,David Wilson,Consumer,South,Technology,Copiers,Laser Printer,764.72,7,0.3,205.12
+CA-2023-1115,2023-11-01,CS-109,Linda Jackson,Home Office,West,Technology,Machines,Paper Shredder,4203.42,8,0.2,876.99
+CA-2024-1291,2023-11-02,CS-114,Thomas Garcia,Corporate,West,Technology,Copiers,Desktop Copier,271.53,1,0.2,49.91
+CA-2023-1167,2023-11-03,CS-104,Michael Brown,Corporate,West,Technology,Accessories,Wireless Mouse,1547.14,9,0.2,201.55
+CA-2024-1212,2023-11-04,CS-119,Lisa Lewis,Home Office,West,Technology,Accessories,USB-C Hub,1776.75,7,0.3,344.43
+CA-2024-1143,2023-11-07,CS-107,Taylor Anderson,Consumer,East,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1518.47,6,0.0,198.44
+CA-2023-1182,2023-11-08,CS-119,Lisa Lewis,Consumer,West,Office Supplies,Paper,A4 Printer Paper,73.06,4,0.2,29.05
+CA-2024-1157,2023-11-09,CS-109,Linda Jackson,Consumer,West,Technology,Machines,Laminating Machine,183.79,2,0.3,51.47
+CA-2023-1046,2023-11-11,CS-119,Lisa Lewis,Home Office,Central,Office Supplies,Binders,Heavy Duty Binder 3-inch,165.97,5,0.3,49.71
+CA-2024-1174,2023-11-15,CS-102,Robert Johnson,Home Office,East,Furniture,Furnishings,Picture Frame,182.21,1,0.2,13.61
+CA-2023-1035,2023-11-15,CS-103,Emily Davis,Home Office,East,Office Supplies,Fasteners,Binder Clips Pack,234.21,7,0.1,80.36
+CA-2024-1287,2023-11-18,CS-111,William Harris,Consumer,South,Technology,Machines,Paper Shredder,556.86,1,0.1,72.9
+CA-2024-1221,2023-11-19,CS-107,Taylor Anderson,Corporate,South,Office Supplies,Fasteners,Paper Clips Tub,173.38,6,0.3,64.5
+CA-2023-1275,2023-11-20,CS-115,Nancy Martinez,Corporate,Central,Technology,Phones,Mobile Charger,937.54,2,0.3,233.37
+CA-2024-1089,2023-11-20,CS-109,Linda Jackson,Corporate,Central,Furniture,Bookcases,3-Shelf Bookcase,63.76,1,0.3,5.36
+CA-2024-1273,2023-11-27,CS-104,Michael Brown,Consumer,South,Office Supplies,Art,Oil Pastels,273.16,7,0.2,105.44
+CA-2023-1190,2023-11-28,CS-101,Jane Smith,Consumer,West,Technology,Accessories,Wireless Mouse,2277.53,9,0.3,374.7
+CA-2023-1297,2023-11-29,CS-111,William Harris,Unknown,South,Technology,Copiers,Laser Printer,2035.18,4,0.2,594.2
+CA-2024-1066,2023-11-30,CS-113,Jessica Thompson,Consumer,Central,Furniture,Chairs,Stackable Plastic Chair,222.38,4,0.3,30.94
+CA-2023-1177,2023-12-02,CS-102,Robert Johnson,Home Office,South,Furniture,Bookcases,3-Shelf Bookcase,767.0,5,0.3,66.6
+CA-2024-1045,2023-12-06,CS-113,Jessica Thompson,Corporate,Central,Office Supplies,Paper,A4 Printer Paper,377.14,10,0.0,111.08
+CA-2023-1095,2023-12-06,CS-108,James Thomas,Consumer,Central,Office Supplies,Envelopes,Bubble Mailers,125.43,8,0.3,30.33
+CA-2023-1139,2023-12-06,CS-118,Christopher Rodriguez,Consumer,East,Furniture,Tables,Study Table,319.84,5,0.0,21.73
+CA-2023-1243,2023-12-06,CS-101,Jane Smith,Unknown,East,Furniture,Tables,Computer Desk,448.13,9,0.3,39.8
+CA-2023-1193,2023-12-10,CS-114,Thomas Garcia,Consumer,Central,Furniture,Tables,Conference Table,533.39,6,0.3,50.04
+CA-2024-1295,2023-12-10,CS-103,Emily Davis,Consumer,South,Office Supplies,Art,Watercolor Set,185.37,9,0.3,60.34
+CA-2023-1217,2023-12-12,CS-113,Jessica Thompson,Home Office,West,Office Supplies,Envelopes,Self-Seal Envelopes,183.24,4,0.0,60.8
+CA-2023-1033,2023-12-12,CS-112,Richard Martin,Corporate,South,Office Supplies,Binders,Heavy Duty Binder 3-inch,6.61,1,0.1,2.28
+CA-2024-1106,2023-12-14,CS-105,Sarah Miller,Home Office,Central,Office Supplies,Envelopes,Manila Envelopes Pack,351.61,8,0.1,56.92
+CA-2024-1057,2023-12-15,CS-102,Robert Johnson,Corporate,Central,Technology,Accessories,Mechanical Keyboard,1472.32,9,0.3,253.02
+CA-2024-1151,2023-12-15,CS-105,Sarah Miller,Consumer,East,Technology,Copiers,Desktop Copier,886.55,5,0.0,178.64
+CA-2023-1141,2023-12-15,CS-119,Lisa Lewis,Home Office,South,Office Supplies,Binders,Presentation Folder,88.46,5,0.3,28.3
+CA-2024-1284,2023-12-16,CS-114,Thomas Garcia,Consumer,Central,Office Supplies,Art,Oil Pastels,35.86,1,0.1,10.82
+CA-2024-1091,2023-12-17,CS-105,Sarah Miller,Home Office,Central,Furniture,Chairs,Executive Leather Chair,829.02,3,0.1,58.85
+CA-2024-1179,2023-12-18,CS-109,Linda Jackson,Corporate,East,Technology,Accessories,Wireless Mouse,1963.06,4,0.3,447.8
+CA-2024-1101,2023-12-18,CS-117,Karen Clark,Home Office,East,Furniture,Furnishings,Desk Lamp,1295.24,7,0.0,69.02
+CA-2023-1002,2023-12-19,CS-119,Lisa Lewis,Corporate,East,Technology,Machines,Label Maker,778.29,2,0.2,84.96
+CA-2023-1116,2023-12-20,CS-104,Michael Brown,Corporate,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,247.23,8,0.2,80.11
+CA-2023-1106,2023-12-20,CS-112,Richard Martin,Consumer,Central,Technology,Phones,Bluetooth Headset,1094.17,4,0.0,298.53
+CA-2023-1127,2023-12-23,CS-103,Emily Davis,Consumer,South,Technology,Accessories,Mechanical Keyboard,296.87,1,0.3,44.38
+CA-2023-1194,2023-12-26,CS-117,Karen Clark,Corporate,East,Office Supplies,Fasteners,Binder Clips Pack,26.62,4,0.2,5.73
+CA-2024-1233,2023-12-31,CS-115,Nancy Martinez,Consumer,East,Furniture,Bookcases,Wooden Wall Shelves,2386.43,7,0.0,147.67
+CA-2024-1041,2024-01-04,CS-113,Jessica Thompson,Consumer,Central,Technology,Accessories,Mechanical Keyboard,423.46,1,0.3,53.85
+CA-2023-1222,2024-01-04,CS-110,Barbara White,Corporate,East,Furniture,Chairs,Office Ergonomic Chair,522.91,3,0.3,76.09
+CA-2023-1165,2024-01-05,CS-108,James Thomas,Consumer,Central,Technology,Accessories,Wireless Mouse,3080.45,7,0.3,308.71
+CA-2023-1170,2024-01-05,CS-110,Barbara White,Consumer,South,Technology,Machines,Paper Shredder,6913.05,9,0.0,1053.8
+CA-2023-1288,2024-01-05,CS-101,Jane Smith,Home Office,West,Furniture,Tables,Study Table,228.98,6,0.3,29.52
+CA-2023-1255,2024-01-06,CS-119,Lisa Lewis,Home Office,East,Technology,Accessories,External Hard Drive 1TB,2349.92,6,0.1,428.11
+CA-2024-1087,2024-01-06,CS-118,Christopher Rodriguez,Corporate,South,Office Supplies,Envelopes,Bubble Mailers,60.78,2,0.2,10.01
+CA-2024-1146,2024-01-08,CS-110,Barbara White,Consumer,East,Furniture,Furnishings,Picture Frame,111.23,1,0.1,6.51
+CA-2023-1147,2024-01-09,CS-103,Emily Davis,Home Office,West,Technology,Accessories,Wireless Mouse,5267.04,8,0.0,957.7
+CA-2023-1065,2024-01-12,CS-117,Karen Clark,Unknown,Central,Furniture,Furnishings,Wall Clock,1361.85,4,0.0,158.35
+CA-2023-1081,2024-01-13,CS-109,Linda Jackson,Consumer,East,Technology,Machines,Paper Shredder,5089.8,10,0.3,700.6
+CA-2024-1244,2024-01-15,CS-107,Taylor Anderson,Home Office,South,Technology,Machines,Laminating Machine,2889.98,8,0.2,704.27
+CA-2024-1072,2024-01-15,CS-114,Thomas Garcia,Home Office,East,Technology,Phones,Mobile Charger,3385.92,6,0.1,935.09
+CA-2023-1071,2024-01-17,CS-104,Michael Brown,Home Office,East,Technology,Copiers,Laser Printer,1062.31,2,0.3,311.98
+CA-2023-1089,2024-01-18,CS-107,Taylor Anderson,Corporate,East,Office Supplies,Paper,A4 Printer Paper,230.92,6,0.1,51.2
+CA-2024-1192,2024-01-19,CS-104,Michael Brown,Home Office,West,Office Supplies,Binders,Heavy Duty Binder 3-inch,100.22,6,0.3,32.33
+CA-2024-1234,2024-01-20,CS-102,Robert Johnson,Corporate,South,Office Supplies,Envelopes,Self-Seal Envelopes,7.85,1,0.1,2.3
+CA-2023-1114,2024-01-21,CS-110,Barbara White,Consumer,South,Technology,Copiers,Laser Printer,2767.3,6,0.2,413.17
+CA-2024-1153,2024-01-22,CS-116,Charles Robinson,Home Office,West,Furniture,Bookcases,Wooden Wall Shelves,969.9,10,0.1,117.52
+CA-2024-1103,2024-01-22,CS-119,Lisa Lewis,Home Office,Central,Office Supplies,Art,Colored Pencils Pack,10.77,1,0.0,3.3
+CA-2023-1258,2024-01-23,CS-112,Richard Martin,Consumer,East,Furniture,Tables,Study Table,694.96,3,0.0,95.75
+CA-2024-1038,2024-01-24,CS-110,Barbara White,Corporate,East,Furniture,Tables,Wooden Dining Table,2888.79,10,0.1,335.35
+CA-2024-1008,2024-01-25,CS-116,Charles Robinson,Home Office,East,Office Supplies,Envelopes,Bubble Mailers,125.54,9,0.0,47.78
+CA-2023-1236,2024-01-26,CS-112,Richard Martin,Corporate,Central,Technology,Phones,Smartphone X1,2458.09,5,0.3,592.22
+CA-2023-1198,2024-01-26,CS-111,William Harris,Consumer,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,928.94,8,0.1,116.33
+CA-2024-1123,2024-01-28,CS-113,Jessica Thompson,Home Office,Central,Furniture,Chairs,Office Ergonomic Chair,149.86,1,0.0,7.57
+CA-2023-1186,2024-01-28,CS-104,Michael Brown,Corporate,West,Technology,Accessories,Wireless Mouse,2357.7,7,0.3,0.0
+CA-2024-1243,2024-02-03,CS-105,Sarah Miller,Corporate,South,Office Supplies,Fasteners,Paper Clips Tub,126.5,5,0.1,36.92
+CA-2024-1231,2024-02-05,CS-102,Robert Johnson,Home Office,Central,Office Supplies,Paper,Legal Pad,77.7,2,0.0,25.44
+CA-2024-1035,2024-02-06,CS-105,Sarah Miller,Home Office,Central,Office Supplies,Envelopes,Self-Seal Envelopes,9.07,1,0.1,2.15
+CA-2023-1077,2024-02-11,CS-101,Jane Smith,Corporate,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,185.59,10,0.2,28.81
+CA-2023-1119,2024-02-11,CS-115,Nancy Martinez,Consumer,Central,Furniture,Chairs,Stackable Plastic Chair,1615.84,10,0.3,240.61
+CA-2024-1282,2024-02-12,CS-116,Charles Robinson,Consumer,Central,Office Supplies,Art,Watercolor Set,81.62,2,0.1,28.49
+CA-2023-1171,2024-02-12,CS-116,Charles Robinson,Corporate,South,Office Supplies,Envelopes,Manila Envelopes Pack,106.84,9,0.0,21.45
+CA-2024-1061,2024-02-16,CS-110,Barbara White,Consumer,West,Office Supplies,Paper,A4 Printer Paper,54.91,10,0.3,13.31
+CA-2023-1267,2024-02-18,CS-118,Christopher Rodriguez,Consumer,Central,Furniture,Furnishings,Desk Lamp,516.35,9,0.2,71.06
+CA-2023-1049,2024-02-18,CS-116,Charles Robinson,Consumer,South,Office Supplies,Binders,3-Ring Binder 1-inch,351.36,9,0.0,100.95
+CA-2023-1032,2024-02-19,CS-105,Sarah Miller,Corporate,West,Technology,Phones,Mobile Charger,4949.32,10,0.1,752.45
+CA-2024-1099,2024-02-19,CS-115,Nancy Martinez,Home Office,Central,Furniture,Furnishings,Desk Lamp,225.37,2,0.1,0.0
+CA-2024-1059,2024-02-20,CS-103,Emily Davis,Consumer,South,Technology,Accessories,Mechanical Keyboard,780.75,2,0.3,0.0
+CA-2023-1266,2024-02-20,CS-118,Christopher Rodriguez,Consumer,East,Technology,Phones,Smartphone X1,5331.65,9,0.2,774.47
+CA-2024-1219,2024-02-23,CS-114,Thomas Garcia,Home Office,East,Technology,Accessories,Wireless Mouse,724.92,5,0.0,170.04
+CA-2023-1157,2024-02-23,CS-115,Nancy Martinez,Corporate,South,Office Supplies,Paper,A4 Printer Paper,313.98,10,0.2,69.76
+CA-2024-1122,2024-02-23,CS-104,Michael Brown,Consumer,Central,Office Supplies,Paper,Legal Pad,143.17,4,0.0,52.67
+CA-2024-1156,2024-02-23,CS-103,Emily Davis,Consumer,Central,Technology,Copiers,Desktop Copier,5714.74,9,0.2,734.77
+CA-2024-1043,2024-02-25,CS-117,Karen Clark,Home Office,Central,Furniture,Chairs,Folding Chair,453.33,6,0.1,55.77
+CA-2024-1104,2024-02-26,CS-111,William Harris,Consumer,West,Furniture,Tables,Computer Desk,754.83,10,0.0,63.22
+CA-2024-1048,2024-02-27,CS-112,Richard Martin,Consumer,South,Technology,Accessories,Mechanical Keyboard,5495.83,10,0.0,1073.04
+CA-2024-1168,2024-02-28,CS-117,Karen Clark,Home Office,South,Office Supplies,Fasteners,Paper Clips Tub,63.23,2,0.3,15.06
+CA-2024-1012,2024-02-28,CS-113,Jessica Thompson,Corporate,South,Technology,Copiers,Desktop Copier,2027.88,4,0.2,0.0
+CA-2023-1176,2024-03-02,CS-110,Barbara White,Corporate,East,Technology,Copiers,Desktop Copier,2306.07,9,0.0,445.11
+CA-2024-1155,2024-03-02,CS-105,Sarah Miller,Consumer,West,Office Supplies,Envelopes,Manila Envelopes Pack,64.97,9,0.3,12.29
+CA-2024-1277,2024-03-02,CS-104,Michael Brown,Consumer,South,Technology,Accessories,USB-C Hub,5175.82,8,0.0,1429.72
+CA-2023-1211,2024-03-04,CS-112,Richard Martin,Corporate,East,Technology,Accessories,USB-C Hub,1385.65,4,0.2,371.53
+CA-2024-1260,2024-03-05,CS-116,Charles Robinson,Home Office,East,Furniture,Bookcases,Wooden Wall Shelves,369.62,3,0.1,45.86
+CA-2024-1173,2024-03-06,CS-117,Karen Clark,Corporate,Central,Furniture,Furnishings,Floor Mat,402.53,6,0.1,59.5
+CA-2023-1006,2024-03-08,CS-119,Lisa Lewis,Consumer,South,Office Supplies,Fasteners,Rubber Bands Box,269.06,9,0.0,76.48
+CA-2024-1246,2024-03-10,CS-116,Charles Robinson,Home Office,West,Office Supplies,Envelopes,Bubble Mailers,209.22,9,0.0,68.13
+CA-2023-1096,2024-03-10,CS-102,Robert Johnson,Corporate,West,Technology,Copiers,All-in-One Inkjet Printer,440.36,2,0.3,83.42
+CA-2024-1255,2024-03-12,CS-100,John Doe,Home Office,West,Furniture,Chairs,Folding Chair,1307.2,7,0.1,109.31
+CA-2023-1121,2024-03-13,CS-116,Charles Robinson,Corporate,East,Office Supplies,Binders,3-Ring Binder 1-inch,98.94,3,0.3,33.49
+CA-2023-1160,2024-03-14,CS-105,Sarah Miller,Home Office,West,Furniture,Tables,Conference Table,1241.96,10,0.2,183.69
+CA-2023-1044,2024-03-15,CS-109,Linda Jackson,Home Office,East,Technology,Phones,Wireless Desk Phone,1071.62,4,0.0,254.91
+CA-2024-1176,2024-03-18,CS-102,Robert Johnson,Consumer,East,Technology,Phones,Bluetooth Headset,2714.43,7,0.0,503.86
+CA-2024-1289,2024-03-19,CS-106,David Wilson,Corporate,Central,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1567.11,10,0.2,149.59
+CA-2024-1037,2024-03-21,CS-118,Christopher Rodriguez,Corporate,West,Furniture,Chairs,Folding Chair,318.71,2,0.3,21.55
+CA-2023-1037,2024-03-21,CS-105,Sarah Miller,Home Office,Central,Technology,Machines,Paper Shredder,2051.36,7,0.1,566.84
+CA-2023-1264,2024-03-21,CS-102,Robert Johnson,Consumer,Central,Furniture,Bookcases,3-Shelf Bookcase,490.62,10,0.2,59.44
+CA-2023-1007,2024-03-21,CS-105,Sarah Miller,Corporate,East,Technology,Copiers,Laser Printer,1451.82,3,0.1,301.8
+CA-2024-1141,2024-03-22,CS-100,John Doe,Consumer,Central,Technology,Accessories,External Hard Drive 1TB,2454.54,6,0.2,596.55
+CA-2023-1191,2024-03-23,CS-115,Nancy Martinez,Home Office,Central,Furniture,Bookcases,3-Shelf Bookcase,2354.69,10,0.2,147.72
+CA-2023-1265,2024-03-25,CS-100,John Doe,Consumer,Central,Furniture,Chairs,Executive Leather Chair,1008.45,10,0.0,148.81
+CA-2023-1280,2024-03-29,CS-104,Michael Brown,Consumer,West,Furniture,Chairs,Stackable Plastic Chair,1484.5,6,0.2,155.66
+CA-2024-1084,2024-03-29,CS-109,Linda Jackson,Consumer,South,Technology,Machines,Laminating Machine,2498.1,10,0.2,627.58
+CA-2023-1075,2024-03-29,CS-113,Jessica Thompson,Corporate,South,Office Supplies,Art,Watercolor Set,153.38,9,0.3,34.83
+CA-2024-1208,2024-03-30,CS-110,Barbara White,Consumer,Central,Office Supplies,Binders,Presentation Folder,100.69,7,0.2,20.28
+CA-2024-1223,2024-03-30,CS-107,Taylor Anderson,Home Office,South,Office Supplies,Fasteners,Paper Clips Tub,281.5,6,0.0,62.91
+CA-2023-1277,2024-04-02,CS-102,Robert Johnson,Corporate,Central,Office Supplies,Paper,Letter Copy Paper,195.32,6,0.0,46.08
+CA-2024-1047,2024-04-02,CS-111,William Harris,Consumer,Central,Technology,Accessories,External Hard Drive 1TB,1019.98,3,0.0,269.63
+CA-2023-1080,2024-04-04,CS-118,Christopher Rodriguez,Home Office,Central,Technology,Copiers,Desktop Copier,1996.63,8,0.2,229.29
+CA-2023-1010,2024-04-07,CS-103,Emily Davis,Consumer,West,Furniture,Bookcases,3-Shelf Bookcase,2161.76,10,0.0,157.58
+CA-2023-1070,2024-04-07,CS-107,Taylor Anderson,Corporate,Central,Office Supplies,Envelopes,Self-Seal Envelopes,34.32,2,0.1,9.22
+CA-2024-1121,2024-04-09,CS-115,Nancy Martinez,Consumer,West,Technology,Accessories,Mechanical Keyboard,860.13,5,0.1,134.69
+CA-2024-1267,2024-04-10,CS-112,Richard Martin,Consumer,West,Technology,Phones,Smartphone X1,766.41,7,0.0,117.67
+CA-2024-1297,2024-04-10,CS-117,Karen Clark,Corporate,East,Furniture,Furnishings,Desk Lamp,1429.2,6,0.3,72.55
+CA-2024-1042,2024-04-11,CS-119,Lisa Lewis,Corporate,West,Office Supplies,Fasteners,Rubber Bands Box,140.57,9,0.3,41.4
+CA-2023-1281,2024-04-12,CS-118,Christopher Rodriguez,Corporate,Central,Office Supplies,Envelopes,Bubble Mailers,79.62,4,0.2,12.15
+CA-2023-1214,2024-04-13,CS-104,Michael Brown,Corporate,West,Furniture,Furnishings,Wall Clock,388.86,3,0.1,49.04
+CA-2024-1020,2024-04-14,CS-115,Nancy Martinez,Corporate,East,Technology,Machines,Laminating Machine,1548.42,4,0.0,428.04
+CA-2023-1163,2024-04-14,CS-111,William Harris,Consumer,South,Furniture,Furnishings,Floor Mat,940.04,8,0.1,100.22
+CA-2023-1227,2024-04-15,CS-114,Thomas Garcia,Home Office,South,Furniture,Furnishings,Picture Frame,513.67,6,0.0,46.41
+CA-2023-1299,2024-04-16,CS-111,William Harris,Consumer,West,Office Supplies,Art,Watercolor Set,66.64,4,0.1,22.05
+CA-2024-1197,2024-04-18,CS-118,Christopher Rodriguez,Consumer,East,Office Supplies,Envelopes,Self-Seal Envelopes,147.19,5,0.3,55.19
+CA-2024-1249,2024-04-19,CS-119,Lisa Lewis,Corporate,East,Office Supplies,Binders,Presentation Folder,150.66,8,0.1,22.93
+CA-2024-1068,2024-04-21,CS-114,Thomas Garcia,Corporate,West,Office Supplies,Paper,Sticky Notes,366.8,10,0.1,105.71
+CA-2024-1031,2024-04-23,CS-101,Jane Smith,Consumer,Central,Furniture,Bookcases,Wooden Wall Shelves,468.05,4,0.2,59.57
+CA-2023-1120,2024-04-24,CS-108,James Thomas,Consumer,East,Office Supplies,Paper,Legal Pad,22.54,5,0.2,7.65
+CA-2023-1253,2024-04-25,CS-114,Thomas Garcia,Consumer,East,Technology,Copiers,Desktop Copier,5016.63,9,0.1,1091.3
+CA-2023-1134,2024-04-25,CS-110,Barbara White,Consumer,Central,Office Supplies,Envelopes,Manila Envelopes Pack,268.49,10,0.3,53.44
+CA-2023-1213,2024-04-26,CS-101,Jane Smith,Home Office,East,Office Supplies,Paper,A4 Printer Paper,148.62,7,0.1,29.74
+CA-2024-1259,2024-04-30,CS-106,David Wilson,Home Office,West,Furniture,Tables,Wooden Dining Table,1204.83,7,0.2,168.06
+CA-2023-1240,2024-05-01,CS-117,Karen Clark,Home Office,East,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1285.4,4,0.0,152.01
+CA-2023-1027,2024-05-01,CS-119,Lisa Lewis,Consumer,South,Office Supplies,Fasteners,Paper Clips Tub,111.86,7,0.0,40.84
+CA-2024-1097,2024-05-02,CS-111,William Harris,Consumer,East,Technology,Machines,Label Maker,1147.13,2,0.0,250.2
+CA-2024-1154,2024-05-02,CS-106,David Wilson,Corporate,East,Office Supplies,Fasteners,Rubber Bands Box,280.33,10,0.3,111.89
+CA-2023-1118,2024-05-02,CS-115,Nancy Martinez,Home Office,West,Office Supplies,Art,Sketchbook,9.03,1,0.0,1.75
+CA-2024-1211,2024-05-07,CS-102,Robert Johnson,Corporate,South,Office Supplies,Paper,Legal Pad,233.44,8,0.1,81.33
+CA-2024-1030,2024-05-10,CS-116,Charles Robinson,Corporate,Central,Furniture,Chairs,Executive Leather Chair,1069.48,4,0.0,53.91
+CA-2024-1144,2024-05-13,CS-108,James Thomas,Corporate,Central,Furniture,Bookcases,3-Shelf Bookcase,1457.11,9,0.3,189.28
+CA-2024-1140,2024-05-14,CS-107,Taylor Anderson,Home Office,East,Technology,Phones,Mobile Charger,5075.1,10,0.3,1139.56
+CA-2023-1042,2024-05-17,CS-103,Emily Davis,Consumer,Central,Office Supplies,Envelopes,Self-Seal Envelopes,30.71,6,0.3,5.11
+CA-2024-1054,2024-05-18,CS-106,David Wilson,Home Office,South,Furniture,Furnishings,Desk Lamp,636.57,3,0.0,89.92
+CA-2024-1102,2024-05-18,CS-113,Jessica Thompson,Consumer,Central,Technology,Machines,Paper Shredder,682.71,2,0.3,137.45
+CA-2024-1257,2024-05-18,CS-111,William Harris,Corporate,Central,Furniture,Chairs,Office Ergonomic Chair,2024.2,9,0.2,251.59
+CA-2023-1189,2024-05-19,CS-117,Karen Clark,Corporate,West,Office Supplies,Binders,3-Ring Binder 1-inch,14.85,1,0.0,4.51
+CA-2024-1170,2024-05-20,CS-111,William Harris,Consumer,Central,Office Supplies,Fasteners,Paper Clips Tub,33.56,1,0.2,9.18
+CA-2023-1101,2024-05-20,CS-100,John Doe,Corporate,Central,Office Supplies,Fasteners,Paper Clips Tub,55.71,10,0.3,19.07
+CA-2024-1266,2024-05-22,CS-105,Sarah Miller,Corporate,West,Furniture,Tables,Study Table,659.53,3,0.1,86.89
+CA-2023-1158,2024-05-22,CS-117,Karen Clark,Home Office,East,Technology,Phones,Bluetooth Headset,6082.45,9,0.0,874.1
+CA-2023-1185,2024-05-23,CS-100,John Doe,Corporate,South,Furniture,Bookcases,3-Shelf Bookcase,357.73,3,0.1,41.04
+CA-2023-1270,2024-05-25,CS-106,David Wilson,Consumer,West,Office Supplies,Paper,Letter Copy Paper,170.54,4,0.0,0.0
+CA-2023-1231,2024-05-25,CS-100,John Doe,Home Office,East,Technology,Machines,Label Maker,5307.32,8,0.1,941.95
+CA-2023-1068,2024-05-30,CS-107,Taylor Anderson,Home Office,East,Technology,Copiers,All-in-One Inkjet Printer,381.13,1,0.0,43.71
+CA-2024-1278,2024-05-30,CS-105,Sarah Miller,Consumer,South,Office Supplies,Envelopes,Bubble Mailers,96.54,5,0.3,21.04
+CA-2024-1163,2024-05-31,CS-112,Richard Martin,Consumer,Central,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1394.2,9,0.1,197.1
+CA-2023-1232,2024-05-31,CS-112,Richard Martin,Corporate,West,Office Supplies,Envelopes,Self-Seal Envelopes,44.01,5,0.2,12.63
+CA-2023-1206,2024-06-01,CS-112,Richard Martin,Home Office,East,Technology,Phones,Wireless Desk Phone,3243.93,6,0.3,430.48
+CA-2023-1052,2024-06-03,CS-108,James Thomas,Consumer,Central,Technology,Copiers,Laser Printer,1428.12,10,0.3,298.03
+CA-2023-1015,2024-06-04,CS-102,Robert Johnson,Consumer,East,Technology,Phones,Wireless Desk Phone,1906.46,7,0.0,413.2
+CA-2024-1186,2024-06-04,CS-112,Richard Martin,Home Office,Central,Office Supplies,Fasteners,Rubber Bands Box,45.83,3,0.3,13.53
+CA-2023-1175,2024-06-05,CS-100,John Doe,Consumer,East,Furniture,Chairs,Folding Chair,989.36,6,0.0,104.17
+CA-2023-1051,2024-06-05,CS-108,James Thomas,Corporate,South,Office Supplies,Paper,Legal Pad,109.98,9,0.1,24.09
+CA-2023-1026,2024-06-07,CS-115,Nancy Martinez,Unknown,West,Technology,Phones,Bluetooth Headset,1339.51,9,0.1,187.3
+CA-2023-1252,2024-06-10,CS-104,Michael Brown,Corporate,West,Furniture,Tables,Study Table,298.21,6,0.2,25.93
+CA-2023-1200,2024-06-13,CS-118,Christopher Rodriguez,Home Office,West,Furniture,Furnishings,Floor Mat,717.47,3,0.3,41.5
+CA-2024-1044,2024-06-13,CS-102,Robert Johnson,Home Office,East,Furniture,Furnishings,Desk Lamp,2083.9,9,0.2,215.69
+CA-2023-1261,2024-06-16,CS-100,John Doe,Corporate,West,Technology,Copiers,All-in-One Inkjet Printer,2446.84,6,0.2,423.62
+CA-2024-1149,2024-06-16,CS-109,Linda Jackson,Corporate,South,Technology,Copiers,Laser Printer,1597.57,6,0.1,225.3
+CA-2024-1175,2024-06-16,CS-107,Taylor Anderson,Consumer,South,Furniture,Furnishings,Desk Lamp,684.72,2,0.0,87.83
+CA-2023-1174,2024-06-20,CS-102,Robert Johnson,Corporate,East,Office Supplies,Envelopes,Bubble Mailers,235.83,6,0.1,41.44
+CA-2024-1262,2024-06-21,CS-108,James Thomas,Corporate,West,Office Supplies,Art,Colored Pencils Pack,78.33,3,0.1,17.19
+CA-2023-1124,2024-06-24,CS-111,William Harris,Consumer,East,Furniture,Tables,Wooden Dining Table,400.78,3,0.1,48.77
+CA-2024-1247,2024-06-24,CS-119,Lisa Lewis,Consumer,South,Furniture,Tables,Wooden Dining Table,320.23,2,0.0,29.55
+CA-2023-1179,2024-06-26,CS-107,Taylor Anderson,Corporate,South,Furniture,Tables,Computer Desk,88.44,2,0.3,10.62
+CA-2024-1236,2024-06-26,CS-115,Nancy Martinez,Consumer,East,Furniture,Chairs,Executive Leather Chair,2068.52,10,0.2,128.88
+CA-2023-1074,2024-06-27,CS-106,David Wilson,Corporate,South,Office Supplies,Art,Watercolor Set,117.58,6,0.0,22.21
+CA-2024-1050,2024-06-28,CS-111,William Harris,Corporate,Central,Office Supplies,Art,Sketchbook,56.32,2,0.1,16.74
+CA-2024-1049,2024-06-29,CS-107,Taylor Anderson,Corporate,South,Office Supplies,Art,Watercolor Set,34.86,9,0.3,7.98
+CA-2024-1080,2024-06-30,CS-109,Linda Jackson,Consumer,East,Office Supplies,Envelopes,Manila Envelopes Pack,76.94,8,0.2,17.23
+CA-2024-1034,2024-06-30,CS-102,Robert Johnson,Corporate,West,Furniture,Furnishings,Desk Lamp,801.46,8,0.3,58.64
+CA-2023-1244,2024-07-01,CS-100,John Doe,Home Office,East,Technology,Phones,Smartphone X1,3123.96,6,0.2,891.39
+CA-2024-1240,2024-07-02,CS-106,David Wilson,Consumer,Central,Technology,Accessories,USB-C Hub,3664.23,10,0.3,943.75
+CA-2023-1132,2024-07-02,CS-106,David Wilson,Consumer,Central,Office Supplies,Fasteners,Binder Clips Pack,12.12,1,0.1,0.0
+CA-2023-1062,2024-07-03,CS-103,Emily Davis,Corporate,Central,Technology,Copiers,Laser Printer,1107.81,7,0.1,319.75
+CA-2024-1027,2024-07-03,CS-110,Barbara White,Corporate,South,Technology,Phones,Bluetooth Headset,4276.08,10,0.1,1211.15
+CA-2023-1250,2024-07-05,CS-106,David Wilson,Corporate,East,Technology,Phones,Smartphone X1,4092.36,9,0.1,854.05
+CA-2024-1274,2024-07-05,CS-117,Karen Clark,Corporate,West,Office Supplies,Binders,Presentation Folder,251.67,7,0.1,0.0
+CA-2023-1272,2024-07-07,CS-101,Jane Smith,Home Office,Central,Office Supplies,Paper,Legal Pad,51.41,2,0.0,12.59
+CA-2023-1196,2024-07-07,CS-108,James Thomas,Home Office,Central,Office Supplies,Paper,A4 Printer Paper,29.73,1,0.0,7.64
+CA-2023-1241,2024-07-07,CS-109,Linda Jackson,Consumer,Central,Technology,Machines,Paper Shredder,324.22,1,0.0,0.0
+CA-2023-1271,2024-07-08,CS-101,Jane Smith,Corporate,Central,Technology,Copiers,All-in-One Inkjet Printer,6312.61,10,0.2,793.17
+CA-2024-1269,2024-07-10,CS-103,Emily Davis,Consumer,East,Furniture,Bookcases,3-Shelf Bookcase,2559.09,9,0.1,134.1
+CA-2023-1291,2024-07-10,CS-111,William Harris,Corporate,South,Office Supplies,Fasteners,Binder Clips Pack,28.74,3,0.2,7.57
+CA-2024-1114,2024-07-12,CS-113,Jessica Thompson,Corporate,West,Office Supplies,Paper,Sticky Notes,335.69,8,0.0,105.93
+CA-2023-1178,2024-07-13,CS-107,Taylor Anderson,Consumer,East,Office Supplies,Binders,3-Ring Binder 1-inch,308.02,9,0.2,96.82
+CA-2023-1237,2024-07-13,CS-119,Lisa Lewis,Consumer,West,Office Supplies,Envelopes,Manila Envelopes Pack,17.95,2,0.3,3.95
+CA-2023-1029,2024-07-15,CS-114,Thomas Garcia,Consumer,South,Office Supplies,Art,Watercolor Set,113.83,5,0.2,37.38
+CA-2024-1210,2024-07-16,CS-106,David Wilson,Consumer,East,Office Supplies,Envelopes,Self-Seal Envelopes,43.25,3,0.1,12.72
+CA-2023-1013,2024-07-17,CS-103,Emily Davis,Consumer,East,Furniture,Tables,Wooden Dining Table,1369.85,7,0.0,91.05
+CA-2023-1040,2024-07-17,CS-110,Barbara White,Corporate,South,Office Supplies,Art,Sketchbook,49.2,4,0.1,16.46
+CA-2023-1135,2024-07-17,CS-110,Barbara White,Corporate,South,Technology,Machines,Paper Shredder,415.74,3,0.3,123.92
+CA-2023-1183,2024-07-17,CS-107,Taylor Anderson,Consumer,South,Furniture,Tables,Conference Table,61.65,1,0.1,8.16
+CA-2023-1020,2024-07-19,CS-104,Michael Brown,Corporate,West,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,319.68,1,0.0,27.29
+CA-2024-1199,2024-07-20,CS-103,Emily Davis,Corporate,East,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,795.61,8,0.0,45.6
+CA-2024-1183,2024-07-21,CS-107,Taylor Anderson,Consumer,West,Furniture,Tables,Computer Desk,112.6,2,0.0,9.44
+CA-2023-1039,2024-07-22,CS-107,Taylor Anderson,Home Office,South,Technology,Machines,Paper Shredder,467.4,1,0.2,98.48
+CA-2024-1164,2024-07-22,CS-104,Michael Brown,Corporate,South,Office Supplies,Binders,Presentation Folder,393.3,9,0.1,111.85
+CA-2024-1096,2024-07-24,CS-101,Jane Smith,Consumer,Central,Office Supplies,Binders,Heavy Duty Binder 3-inch,133.45,5,0.3,33.61
+CA-2023-1276,2024-07-24,CS-108,James Thomas,Corporate,East,Office Supplies,Binders,Heavy Duty Binder 3-inch,278.24,10,0.1,61.53
+CA-2023-1143,2024-07-24,CS-117,Karen Clark,Home Office,South,Furniture,Chairs,Office Ergonomic Chair,908.32,6,0.3,46.54
+CA-2024-1275,2024-07-25,CS-115,Nancy Martinez,Consumer,East,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,290.66,3,0.3,21.58
+CA-2024-1040,2024-07-27,CS-111,William Harris,Consumer,Central,Furniture,Tables,Study Table,1177.96,10,0.3,110.16
+CA-2024-1132,2024-07-30,CS-119,Lisa Lewis,Corporate,East,Office Supplies,Art,Watercolor Set,45.0,7,0.3,14.04
+CA-2023-1268,2024-07-30,CS-115,Nancy Martinez,Consumer,Central,Office Supplies,Envelopes,Bubble Mailers,14.94,1,0.1,3.1
+CA-2023-1138,2024-08-01,CS-107,Taylor Anderson,Home Office,West,Office Supplies,Binders,Presentation Folder,22.07,1,0.0,7.19
+CA-2023-1036,2024-08-02,CS-101,Jane Smith,Corporate,South,Technology,Copiers,Desktop Copier,2482.46,9,0.3,563.81
+CA-2024-1109,2024-08-02,CS-101,Jane Smith,Home Office,West,Office Supplies,Envelopes,Manila Envelopes Pack,100.35,4,0.3,36.63
+CA-2023-1247,2024-08-03,CS-101,Jane Smith,Home Office,South,Technology,Phones,Bluetooth Headset,810.26,2,0.2,119.03
+CA-2024-1290,2024-08-04,CS-101,Jane Smith,Home Office,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,638.55,8,0.3,49.16
+CA-2023-1192,2024-08-04,CS-101,Jane Smith,Consumer,Central,Technology,Accessories,Wireless Mouse,1706.22,8,0.2,200.9
+CA-2024-1105,2024-08-04,CS-116,Charles Robinson,Corporate,Central,Furniture,Furnishings,Desk Lamp,685.95,6,0.3,41.16
+CA-2024-1288,2024-08-06,CS-112,Richard Martin,Consumer,West,Office Supplies,Envelopes,Bubble Mailers,36.51,2,0.3,7.12
+CA-2024-1139,2024-08-06,CS-112,Richard Martin,Consumer,Central,Furniture,Chairs,Folding Chair,1705.67,7,0.2,91.6
+CA-2024-1224,2024-08-08,CS-116,Charles Robinson,Consumer,West,Office Supplies,Binders,Heavy Duty Binder 3-inch,234.06,9,0.0,66.75
+CA-2024-1015,2024-08-08,CS-119,Lisa Lewis,Home Office,East,Technology,Phones,Mobile Charger,4463.68,8,0.3,792.21
+CA-2023-1246,2024-08-09,CS-119,Lisa Lewis,Corporate,East,Office Supplies,Paper,Sticky Notes,122.64,4,0.1,37.31
+CA-2024-1217,2024-08-09,CS-111,William Harris,Consumer,Central,Technology,Accessories,External Hard Drive 1TB,2221.03,5,0.0,455.29
+CA-2024-1081,2024-08-10,CS-104,Michael Brown,Home Office,South,Office Supplies,Binders,Presentation Folder,72.15,8,0.2,21.96
+CA-2024-1002,2024-08-12,CS-116,Charles Robinson,Consumer,West,Office Supplies,Art,Oil Pastels,26.14,3,0.0,5.64
+CA-2023-1031,2024-08-12,CS-112,Richard Martin,Corporate,East,Office Supplies,Art,Oil Pastels,239.77,7,0.1,52.33
+CA-2024-1238,2024-08-13,CS-115,Nancy Martinez,Home Office,Central,Technology,Copiers,Laser Printer,5074.49,9,0.0,811.62
+CA-2023-1072,2024-08-14,CS-116,Charles Robinson,Consumer,West,Technology,Machines,Laminating Machine,288.67,2,0.2,77.66
+CA-2023-1104,2024-08-17,CS-104,Michael Brown,Consumer,Central,Technology,Phones,Smartphone X1,906.73,2,0.1,206.55
+CA-2023-1093,2024-08-18,CS-110,Barbara White,Consumer,East,Office Supplies,Fasteners,Rubber Bands Box,75.2,3,0.3,26.54
+CA-2024-1113,2024-08-21,CS-112,Richard Martin,Home Office,West,Office Supplies,Paper,Letter Copy Paper,77.83,2,0.2,12.76
+CA-2023-1181,2024-08-21,CS-103,Emily Davis,Consumer,East,Furniture,Furnishings,Picture Frame,928.55,6,0.1,88.39
+CA-2024-1258,2024-08-21,CS-112,Richard Martin,Consumer,East,Furniture,Chairs,Office Ergonomic Chair,3064.49,10,0.1,369.17
+CA-2024-1017,2024-08-22,CS-117,Karen Clark,Consumer,South,Office Supplies,Art,Oil Pastels,28.4,1,0.1,4.9
+CA-2023-1199,2024-08-26,CS-107,Taylor Anderson,Home Office,East,Office Supplies,Fasteners,Rubber Bands Box,381.81,9,0.1,64.81
+CA-2023-1224,2024-08-27,CS-115,Nancy Martinez,Home Office,South,Furniture,Furnishings,Wall Clock,527.81,10,0.1,51.89
+CA-2023-1130,2024-08-28,CS-105,Sarah Miller,Home Office,South,Technology,Machines,Laminating Machine,3120.3,6,0.2,499.18
+CA-2023-1256,2024-08-29,CS-105,Sarah Miller,Consumer,East,Technology,Accessories,Wireless Mouse,2312.3,3,0.0,611.05
+CA-2024-1227,2024-08-29,CS-106,David Wilson,Home Office,East,Technology,Copiers,Desktop Copier,607.05,6,0.0,107.83
+CA-2024-1235,2024-08-30,CS-105,Sarah Miller,Corporate,South,Technology,Machines,Paper Shredder,5396.74,10,0.1,964.72
+CA-2023-1111,2024-08-30,CS-110,Barbara White,Unknown,South,Technology,Copiers,All-in-One Inkjet Printer,628.74,1,0.2,149.39
+CA-2024-1052,2024-08-31,CS-106,David Wilson,Home Office,East,Technology,Phones,Smartphone X1,6569.35,10,0.1,989.79
+CA-2023-1146,2024-08-31,CS-104,Michael Brown,Corporate,Central,Technology,Accessories,External Hard Drive 1TB,1358.27,6,0.3,224.36
+CA-2023-1201,2024-09-01,CS-108,James Thomas,Corporate,East,Furniture,Furnishings,Picture Frame,1330.54,9,0.0,171.18
+CA-2023-1289,2024-09-02,CS-104,Michael Brown,Corporate,East,Furniture,Tables,Study Table,511.57,2,0.0,28.64
+CA-2023-1187,2024-09-03,CS-107,Taylor Anderson,Consumer,Central,Furniture,Furnishings,Wall Clock,3148.94,10,0.1,241.37
+CA-2023-1041,2024-09-03,CS-109,Linda Jackson,Consumer,West,Office Supplies,Paper,Sticky Notes,110.58,3,0.0,31.88
+CA-2024-1239,2024-09-08,CS-117,Karen Clark,Consumer,Central,Office Supplies,Paper,Legal Pad,30.11,2,0.1,5.14
+CA-2024-1001,2024-09-08,CS-100,John Doe,Home Office,South,Furniture,Bookcases,Wooden Wall Shelves,131.21,1,0.1,8.57
+CA-2023-1259,2024-09-09,CS-117,Karen Clark,Consumer,South,Technology,Machines,Paper Shredder,529.83,1,0.3,115.4
+CA-2024-1196,2024-09-10,CS-118,Christopher Rodriguez,Corporate,West,Technology,Machines,Paper Shredder,405.38,4,0.3,67.2
+CA-2024-1265,2024-09-10,CS-117,Karen Clark,Consumer,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,808.2,4,0.1,76.46
+CA-2024-1136,2024-09-10,CS-108,James Thomas,Home Office,East,Office Supplies,Fasteners,Paper Clips Tub,3.92,1,0.3,1.44
+CA-2023-1278,2024-09-11,CS-112,Richard Martin,Corporate,South,Office Supplies,Fasteners,Binder Clips Pack,95.58,8,0.1,36.81
+CA-2023-1294,2024-09-12,CS-102,Robert Johnson,Consumer,West,Technology,Machines,Laminating Machine,2747.44,8,0.3,306.78
+CA-2024-1158,2024-09-12,CS-104,Michael Brown,Consumer,South,Office Supplies,Envelopes,Manila Envelopes Pack,139.08,6,0.3,34.61
+CA-2023-1257,2024-09-13,CS-115,Nancy Martinez,Corporate,West,Furniture,Furnishings,Floor Mat,2369.09,10,0.2,158.19
+CA-2024-1082,2024-09-14,CS-106,David Wilson,Home Office,West,Office Supplies,Paper,A4 Printer Paper,50.09,2,0.0,12.45
+CA-2024-1024,2024-09-15,CS-110,Barbara White,Corporate,Central,Furniture,Furnishings,Picture Frame,1871.32,8,0.2,276.82
+CA-2024-1145,2024-09-16,CS-103,Emily Davis,Home Office,East,Technology,Phones,Wireless Desk Phone,335.88,2,0.2,67.07
+CA-2023-1038,2024-09-16,CS-112,Richard Martin,Corporate,East,Office Supplies,Art,Watercolor Set,261.78,8,0.2,73.08
+CA-2023-1226,2024-09-19,CS-101,Jane Smith,Consumer,West,Technology,Machines,Paper Shredder,644.7,3,0.2,147.42
+CA-2023-1073,2024-09-20,CS-117,Karen Clark,Consumer,Central,Furniture,Tables,Computer Desk,1469.08,5,0.1,156.65
+CA-2023-1097,2024-09-21,CS-113,Jessica Thompson,Corporate,East,Furniture,Furnishings,Wall Clock,2351.66,9,0.1,317.16
+CA-2024-1185,2024-09-22,CS-118,Christopher Rodriguez,Consumer,Central,Furniture,Bookcases,3-Shelf Bookcase,167.19,1,0.3,11.86
+CA-2023-1228,2024-09-25,CS-109,Linda Jackson,Home Office,West,Technology,Machines,Paper Shredder,3316.9,6,0.2,645.56
+CA-2024-1137,2024-09-25,CS-119,Lisa Lewis,Corporate,South,Office Supplies,Binders,3-Ring Binder 1-inch,27.1,3,0.1,5.48
+CA-2023-1057,2024-09-26,CS-107,Taylor Anderson,Corporate,West,Furniture,Furnishings,Wall Clock,810.22,8,0.2,95.41
+CA-2024-1178,2024-09-27,CS-114,Thomas Garcia,Consumer,West,Furniture,Chairs,Office Ergonomic Chair,344.4,3,0.2,27.94
+CA-2023-1091,2024-09-29,CS-114,Thomas Garcia,Consumer,East,Office Supplies,Fasteners,Binder Clips Pack,24.7,1,0.2,7.5
+CA-2024-1032,2024-09-29,CS-117,Karen Clark,Home Office,East,Furniture,Bookcases,Wooden Wall Shelves,709.1,6,0.1,47.6
+CA-2024-1046,2024-10-01,CS-100,John Doe,Corporate,South,Furniture,Tables,Conference Table,502.46,5,0.2,25.84
+CA-2024-1138,2024-10-03,CS-117,Karen Clark,Consumer,East,Office Supplies,Envelopes,Manila Envelopes Pack,57.35,8,0.3,15.36
+CA-2024-1204,2024-10-03,CS-106,David Wilson,Home Office,West,Technology,Machines,Paper Shredder,652.71,2,0.0,116.08
+CA-2023-1060,2024-10-04,CS-101,Jane Smith,Corporate,South,Furniture,Bookcases,Wooden Wall Shelves,208.01,3,0.1,14.58
+CA-2024-1060,2024-10-09,CS-101,Jane Smith,Corporate,East,Office Supplies,Fasteners,Paper Clips Tub,376.07,10,0.1,75.46
+CA-2024-1226,2024-10-10,CS-115,Nancy Martinez,Consumer,Central,Furniture,Chairs,Stackable Plastic Chair,1582.94,7,0.3,207.12
+CA-2023-1172,2024-10-11,CS-102,Robert Johnson,Corporate,South,Technology,Accessories,Wireless Mouse,1669.44,4,0.0,414.24
+CA-2024-1245,2024-10-12,CS-102,Robert Johnson,Corporate,South,Office Supplies,Binders,Presentation Folder,31.6,2,0.0,0.0
+CA-2024-1167,2024-10-12,CS-108,James Thomas,Home Office,South,Office Supplies,Paper,Sticky Notes,260.04,6,0.1,39.14
+CA-2023-1149,2024-10-15,CS-102,Robert Johnson,Consumer,West,Technology,Copiers,Desktop Copier,4019.61,10,0.3,1042.07
+CA-2023-1296,2024-10-15,CS-118,Christopher Rodriguez,Corporate,South,Technology,Machines,Laminating Machine,1223.87,3,0.1,350.89
+CA-2023-1058,2024-10-16,CS-113,Jessica Thompson,Home Office,Central,Office Supplies,Art,Watercolor Set,54.88,7,0.2,21.85
+CA-2024-1053,2024-10-16,CS-114,Thomas Garcia,Corporate,South,Technology,Copiers,All-in-One Inkjet Printer,301.71,3,0.3,87.83
+CA-2024-1181,2024-10-16,CS-107,Taylor Anderson,Home Office,West,Office Supplies,Fasteners,Paper Clips Tub,110.81,4,0.3,21.73
+CA-2023-1000,2024-10-16,CS-103,Emily Davis,Consumer,Central,Furniture,Tables,Wooden Dining Table,354.21,2,0.3,18.84
+CA-2024-1063,2024-10-17,CS-108,James Thomas,Unknown,South,Office Supplies,Paper,Letter Copy Paper,318.32,10,0.0,110.03
+CA-2023-1004,2024-10-17,CS-117,Karen Clark,Consumer,Central,Furniture,Tables,Conference Table,817.68,6,0.2,58.27
+CA-2024-1118,2024-10-18,CS-104,Michael Brown,Consumer,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,672.03,10,0.1,90.52
+CA-2023-1249,2024-10-18,CS-113,Jessica Thompson,Corporate,Central,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,1468.86,8,0.0,99.26
+CA-2023-1102,2024-10-19,CS-102,Robert Johnson,Corporate,South,Technology,Copiers,Desktop Copier,4891.23,9,0.3,1302.43
+CA-2023-1098,2024-10-22,CS-111,William Harris,Corporate,South,Technology,Phones,Wireless Desk Phone,4565.94,8,0.1,1049.77
+CA-2023-1012,2024-10-23,CS-103,Emily Davis,Consumer,South,Technology,Copiers,Desktop Copier,713.26,4,0.1,203.03
+CA-2024-1133,2024-10-24,CS-116,Charles Robinson,Consumer,Central,Office Supplies,Envelopes,Manila Envelopes Pack,315.45,8,0.2,88.57
+CA-2024-1280,2024-10-24,CS-113,Jessica Thompson,Unknown,Central,Furniture,Chairs,Office Ergonomic Chair,1108.59,6,0.2,73.47
+CA-2023-1063,2024-10-25,CS-102,Robert Johnson,Home Office,South,Technology,Copiers,Laser Printer,617.64,7,0.3,128.17
+CA-2024-1074,2024-10-26,CS-115,Nancy Martinez,Home Office,West,Technology,Accessories,USB-C Hub,2376.3,6,0.0,468.71
+CA-2023-1001,2024-10-27,CS-117,Karen Clark,Corporate,West,Office Supplies,Fasteners,Rubber Bands Box,9.74,1,0.2,3.79
+CA-2024-1177,2024-10-28,CS-100,John Doe,Corporate,Central,Technology,Accessories,Wireless Mouse,927.04,2,0.1,187.06
+CA-2024-1150,2024-10-29,CS-114,Thomas Garcia,Home Office,Central,Technology,Machines,Laminating Machine,1678.48,5,0.1,239.6
+CA-2024-1131,2024-10-31,CS-104,Michael Brown,Consumer,Central,Office Supplies,Envelopes,Bubble Mailers,160.79,5,0.0,44.73
+CA-2023-1159,2024-10-31,CS-107,Taylor Anderson,Corporate,East,Office Supplies,Art,Sketchbook,89.51,2,0.1,29.93
+CA-2023-1225,2024-11-01,CS-110,Barbara White,Consumer,West,Technology,Copiers,Laser Printer,3264.25,9,0.1,745.17
+CA-2023-1112,2024-11-02,CS-118,Christopher Rodriguez,Home Office,West,Technology,Phones,Mobile Charger,1348.67,3,0.3,143.38
+CA-2024-1160,2024-11-05,CS-117,Karen Clark,Consumer,East,Office Supplies,Paper,Letter Copy Paper,289.18,10,0.3,78.91
+CA-2024-1019,2024-11-06,CS-104,Michael Brown,Consumer,West,Furniture,Chairs,Folding Chair,642.85,5,0.1,39.7
+CA-2024-1252,2024-11-12,CS-108,James Thomas,Consumer,South,Office Supplies,Fasteners,Rubber Bands Box,82.73,3,0.3,32.22
+CA-2024-1229,2024-11-12,CS-101,Jane Smith,Home Office,Central,Office Supplies,Fasteners,Binder Clips Pack,77.66,2,0.1,25.32
+CA-2023-1011,2024-11-16,CS-115,Nancy Martinez,Consumer,West,Technology,Machines,Laminating Machine,939.97,8,0.3,256.39
+CA-2024-1112,2024-11-18,CS-102,Robert Johnson,Corporate,West,Furniture,Chairs,Office Ergonomic Chair,1794.71,9,0.2,178.83
+CA-2024-1014,2024-11-18,CS-106,David Wilson,Consumer,East,Furniture,Furnishings,Picture Frame,1860.19,6,0.0,206.1
+CA-2024-1073,2024-11-21,CS-111,William Harris,Consumer,East,Office Supplies,Art,Oil Pastels,214.89,10,0.0,73.79
+CA-2024-1293,2024-11-21,CS-113,Jessica Thompson,Corporate,East,Office Supplies,Paper,Legal Pad,103.87,10,0.3,35.69
+CA-2024-1202,2024-11-22,CS-117,Karen Clark,Consumer,South,Technology,Phones,Smartphone X1,3631.21,7,0.0,1037.67
+CA-2023-1209,2024-11-24,CS-116,Charles Robinson,Home Office,South,Technology,Phones,Smartphone X1,4950.46,9,0.2,558.25
+CA-2023-1161,2024-11-26,CS-103,Emily Davis,Consumer,South,Furniture,Bookcases,Wooden Wall Shelves,625.02,3,0.2,83.03
+CA-2024-1228,2024-11-26,CS-104,Michael Brown,Home Office,West,Furniture,Furnishings,Desk Lamp,2201.1,9,0.2,294.33
+CA-2023-1203,2024-11-28,CS-112,Richard Martin,Consumer,South,Office Supplies,Paper,A4 Printer Paper,290.34,8,0.2,104.73
+CA-2024-1171,2024-11-29,CS-119,Lisa Lewis,Home Office,West,Furniture,Tables,Conference Table,306.93,3,0.2,21.23
+CA-2023-1208,2024-11-29,CS-100,John Doe,Corporate,West,Technology,Accessories,Wireless Mouse,1004.23,4,0.2,170.46
+CA-2024-1270,2024-12-01,CS-112,Richard Martin,Home Office,East,Office Supplies,Paper,A4 Printer Paper,153.64,4,0.2,58.51
+CA-2023-1274,2024-12-03,CS-107,Taylor Anderson,Consumer,Central,Furniture,Furnishings,Picture Frame,375.01,4,0.0,25.37
+CA-2024-1209,2024-12-04,CS-107,Taylor Anderson,Home Office,South,Technology,Copiers,Desktop Copier,3197.88,8,0.1,919.89
+CA-2023-1207,2024-12-06,CS-102,Robert Johnson,Unknown,East,Office Supplies,Binders,3-Ring Binder 1-inch,131.8,10,0.1,28.64
+CA-2024-1000,2024-12-07,CS-118,Christopher Rodriguez,Consumer,Central,Furniture,Furnishings,Desk Lamp,228.59,1,0.3,20.95
+CA-2023-1078,2024-12-07,CS-111,William Harris,Consumer,South,Furniture,Tables,Study Table,1361.08,10,0.2,98.21
+CA-2024-1206,2024-12-11,CS-104,Michael Brown,Corporate,West,Technology,Copiers,Laser Printer,4135.45,8,0.3,605.78
+CA-2024-1232,2024-12-13,CS-115,Nancy Martinez,Corporate,West,Furniture,Tables,Wooden Dining Table,142.8,1,0.1,12.52
+CA-2023-1028,2024-12-13,CS-116,Charles Robinson,Corporate,East,Technology,Accessories,Wireless Mouse,3019.47,8,0.2,671.92
+CA-2023-1260,2024-12-14,CS-118,Christopher Rodriguez,Unknown,South,Furniture,Bookcases,5-Shelf Heavy Duty Bookcase,904.47,4,0.3,68.54
+CA-2024-1076,2024-12-14,CS-104,Michael Brown,Corporate,West,Furniture,Chairs,Stackable Plastic Chair,1908.89,7,0.2,0.0
+CA-2023-1064,2024-12-14,CS-117,Karen Clark,Corporate,West,Office Supplies,Binders,Heavy Duty Binder 3-inch,382.54,10,0.2,99.91
+CA-2024-1215,2024-12-15,CS-104,Michael Brown,Corporate,South,Technology,Accessories,USB-C Hub,2756.24,4,0.0,667.9
+CA-2023-1084,2024-12-16,CS-112,Richard Martin,Consumer,East,Office Supplies,Fasteners,Rubber Bands Box,210.93,6,0.0,53.97
+CA-2024-1225,2024-12-17,CS-102,Robert Johnson,Consumer,South,Technology,Phones,Wireless Desk Phone,1220.46,6,0.2,285.73
+CA-2023-1263,2024-12-17,CS-105,Sarah Miller,Consumer,West,Technology,Machines,Paper Shredder,859.55,9,0.3,101.61
+CA-2023-1173,2024-12-19,CS-100,John Doe,Consumer,South,Office Supplies,Fasteners,Binder Clips Pack,42.85,5,0.2,7.69
+CA-2023-1219,2024-12-19,CS-104,Michael Brown,Consumer,East,Office Supplies,Envelopes,Bubble Mailers,30.87,2,0.1,11.57
+CA-2024-1276,2024-12-21,CS-104,Michael Brown,Corporate,East,Technology,Machines,Paper Shredder,136.48,1,0.1,15.8
+CA-2023-1090,2024-12-23,CS-115,Nancy Martinez,Corporate,East,Furniture,Chairs,Stackable Plastic Chair,841.37,4,0.3,51.42
+CA-2023-1024,2024-12-26,CS-113,Jessica Thompson,Consumer,West,Office Supplies,Envelopes,Manila Envelopes Pack,167.29,6,0.2,52.98
+CA-2024-1075,2024-12-27,CS-117,Karen Clark,Home Office,Central,Office Supplies,Fasteners,Rubber Bands Box,62.69,2,0.3,13.92
+CA-2023-1234,2024-12-28,CS-113,Jessica Thompson,Home Office,Central,Office Supplies,Binders,Presentation Folder,20.77,2,0.1,7.19
+CA-2023-1088,2024-12-29,CS-116,Charles Robinson,Consumer,Central,Furniture,Tables,Computer Desk,2315.46,8,0.1,304.88
+CA-2024-1142,2024-12-29,CS-112,Richard Martin,Corporate,Central,Office Supplies,Paper,Letter Copy Paper,39.95,5,0.1,12.04
+CA-2024-1272,2024-12-29,CS-102,Robert Johnson,Consumer,West,Technology,Accessories,USB-C Hub,1364.75,3,0.3,253.15
+CA-2023-1140,2024-12-30,CS-112,Richard Martin,Consumer,Central,Furniture,Tables,Study Table,1345.67,9,0.0,134.67
